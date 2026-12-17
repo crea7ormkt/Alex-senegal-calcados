@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ALEX SENEGAL CALÇADOS | Tênis de corrida, casual, basquete e skate</title>
 <meta name="claude:search" content="Catálogo online de uma loja de tênis em preto e laranja. O cliente escolhe o tênis, o tamanho e a quantidade, monta a sacola e envia o pedido pelo WhatsApp, no varejo ou atacado. Tem banner com caixas de tênis, vitrines 3D e painel do lojista.">
-<meta name="description" content="Catálogo ALEX SENEGAL CALÇADOS: escolha o seu tênis, selecione o tamanho e finalize o pedido pelo WhatsApp. Pagamento via Pix, retirada na loja ou envio para todo o Brasil e atacado a partir de R$ 40.">
+<meta name="description" content="Catálogo ALEX SENEGAL CALÇADOS: escolha o seu tênis, selecione o tamanho e finalize o pedido pelo WhatsApp. Pagamento via Pix, retirada na loja ou envio para todo o Brasil. Varejo e atacado.">
 <meta name="theme-color" content="#0a0a0a">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,700;1,800;1,900&family=Barlow:wght@400;500;600;700;800&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,700;1,800;1,900&family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
@@ -17,7 +17,7 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://alex-senegal-calcados.onrender.com/">
 <meta property="og:title" content="ALEX SENEGAL CALÇADOS · Tênis nacionais e importados">
-<meta property="og:description" content="Escolha o seu tênis no site e finalize pelo WhatsApp. Pix, retirada na loja ou envio para todo o Brasil e atacado a partir de R$ 40.">
+<meta property="og:description" content="Escolha o seu tênis no site e finalize pelo WhatsApp. Pix, retirada na loja ou envio para todo o Brasil. Varejo e atacado.">
 <meta property="og:image" content="https://alex-senegal-calcados.onrender.com/img/og.jpg?v=2">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="ALEX SENEGAL CALÇADOS: tênis que viram estilo">
@@ -746,6 +746,7 @@ h2{font-size:clamp(38px,5.4vw,68px)}
 .ph-stk{position:absolute;right:-22px;top:-26px;width:122px;aspect-ratio:1;border-radius:50%;background:#fff;color:#0b0b0b;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(12deg);box-shadow:0 14px 30px -10px rgba(0,0,0,.7);text-transform:uppercase;line-height:1;font-style:italic}
 .ph-stk::before{content:"";position:absolute;inset:6px;border-radius:50%;border:1.5px dashed rgba(0,0,0,.35)}
 .ph-stk b{font:italic 900 36px/1 "Barlow Condensed",Impact,sans-serif;color:var(--or);margin:3px 0}
+.ph-stk b.lg{font-size:28px}
 .ph-stk small{font-size:11px;font-weight:800;letter-spacing:.1em}
 .ph-fig figcaption{position:absolute;left:-26px;bottom:24px;background:#0b0b0b;border-left:5px solid var(--or);padding:10px 16px;font:italic 800 20px/1.05 "Barlow Condensed",Impact,sans-serif;text-transform:uppercase;box-shadow:0 14px 30px -12px rgba(0,0,0,.8)}
 .ph-fig figcaption span{display:block;font:600 12px Barlow,sans-serif;letter-spacing:.12em;color:var(--mut);margin-top:4px}
@@ -754,7 +755,7 @@ h2{font-size:clamp(38px,5.4vw,68px)}
  .slide.sl-ph{align-items:flex-start}
  .ph-fig{order:-1;width:min(78%,320px);margin:6px auto 18px}
  .ph-frame{aspect-ratio:1.15}
- .ph-stk{width:92px;right:-14px;top:-16px}.ph-stk b{font-size:27px}.ph-stk small{font-size:9px}
+ .ph-stk{width:92px;right:-14px;top:-16px}.ph-stk b{font-size:27px}.ph-stk b.lg{font-size:21px}.ph-stk small{font-size:9px}
  .ph-fig figcaption{left:-14px;bottom:12px;font-size:16px;padding:8px 12px}
  .sl-ph .sl-tx .ttl{font-size:clamp(44px,12.5vw,66px)}
  .ph-facts{margin-top:18px;font-size:13px;gap:6px 16px}
@@ -935,7 +936,14 @@ html .ph-fig figcaption{border-left-color:#f2eee6}
 html .lj-l svg,html .ft-cont svg,html .c-cat,html .c-at,html .wel-l i{color:#bdb6aa}
 html .wel-l i{background:rgba(255,255,255,.07)}
 html .pr-k{color:#f2eee6}
+.promo::before{width:24%}
+@media(max-width:700px){.promo::before{width:100%;opacity:.28}}
 html .ft-logo img{box-shadow:0 18px 40px -18px rgba(255,255,255,.18)}
+[data-atac="curto"]{font-style:normal}
+/* editor de categorias: mover os tênis antes de excluir */
+.cat-mv{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 12px;padding:14px;border-radius:12px;border:1px solid #f0c9a8;background:#fff6ee;color:#111;font-size:14px}
+.cat-mv p{flex:1 1 100%;margin:0;color:#111}.cat-mv .inp{flex:1 1 180px;width:auto}
+@media(min-width:901px){.styles{grid-template-columns:repeat(var(--cols,4),minmax(0,1fr))}}
 /* categoria com foto real do tênis */
 .sty.sty-ft::before{background:#141414}
 .sty.sty-ft::after{display:none}
@@ -1426,10 +1434,10 @@ html.ldm-on,html.ldm-on body{overflow:hidden!important}
 </section>
 
 <!-- 7. faixa promocional -->
-<section class="promo">
+<section class="promo" id="promo">
  <div class="wrap">
-  <div><span class="pr-k">Para quem revende</span><h2>Atacado a partir de <b>R$ 40</b></h2><p>Ative o modo Atacado, monte o pedido e feche direto com a loja pelo WhatsApp.</p></div>
-  <button class="btn btn-bk" data-modo="atacado" data-go-cat="todos">Ver preços de atacado <svg><use href="#i-arr"/></svg></button>
+  <div><span class="pr-k" id="prK">Para quem revende</span><h2 id="prT">Atacado a partir de <b>R$ 54,99</b></h2><p id="prP">Ative o modo Atacado, monte o pedido e feche direto com a loja pelo WhatsApp.</p></div>
+  <button class="btn btn-bk" data-modo="atacado" data-go-cat="todos"><span id="prB">Ver preços de atacado</span> <svg><use href="#i-arr"/></svg></button>
  </div>
 </section>
 
@@ -1488,7 +1496,7 @@ html.ldm-on,html.ldm-on body{overflow:hidden!important}
    <a class="ig2-ph" id="igPh" href="#" target="_blank" rel="noopener noreferrer" aria-label="Abrir o Instagram @alexsenegal_calcados">
     <span class="ig2-scr">
      <span class="ig2-bar"><b>alexsenegal_calcados</b><svg><use href="#i-ig"/></svg></span>
-     <span class="ig2-pf"><span class="ig2-av"><img src="img/logo.webp" alt="" width="72" height="72" loading="lazy"></span><span class="ig2-st"><span><b>Varejo</b>1 par</span><span><b>Atacado</b>R$ 40+</span><span><b>Envio</b>Brasil</span></span></span>
+     <span class="ig2-pf"><span class="ig2-av"><img src="img/logo.webp" alt="" width="72" height="72" loading="lazy"></span><span class="ig2-st"><span><b>Varejo</b>1 par</span><span><b>Atacado</b><i data-atac="curto">R$ 54,99+</i></span><span><b>Envio</b>Brasil</span></span></span>
      <span class="ig2-nm"><b>Alex Senegal Calçados</b><small>Loja de calçados · Brás, SP</small></span>
      <span class="ig2-bio">Nike · Jordan · adidas · New Balance<br>Shopping 25 Brás · Box BTC 17, 18 e 19<br>Atendimento por vídeo chamada 📲</span>
      <span class="ig2-bt"><span class="ig2-fw">Seguir</span><span class="ig2-ms">Mensagem</span></span>
@@ -1501,7 +1509,7 @@ html.ldm-on,html.ldm-on body{overflow:hidden!important}
       <span class="t gy2"><img src="img/ig-j4.webp" alt="" loading="lazy"><svg class="rl"><use href="#i-vc"/></svg></span>
       <span class="t wh"><small>Shopping 25 Brás</small><b>Box BTC</b><b>17·18·19</b></span>
       <span class="t bg2"><img src="img/ig-nb.webp" alt="" loading="lazy"><em>Reposição</em></span>
-      <span class="t bk"><small>Atacado</small><b>R$ 40</b><small>a partir de</small></span>
+      <span class="t bk" data-atac="selo"><small>Atacado</small><b class="lg">R$ 54,99</b><small>a partir de</small></span>
       <span class="t dk"><img src="img/ig-af1-preto.webp" alt="" loading="lazy"></span>
       <span class="t wh"><small>Ao vivo</small><b>Vídeo</b><b>chamada</b></span>
      </span>
@@ -1568,7 +1576,7 @@ html.ldm-on,html.ldm-on body{overflow:hidden!important}
 <div class="ov" id="welOv" aria-hidden="true"><div class="dlg wel" role="dialog" aria-modal="true" aria-labelledby="welT">
  <button class="x" data-close aria-label="Fechar"><svg><use href="#i-x"/></svg></button>
  <div class="wel-top"><img class="wel-lg" src="img/logo.webp" alt="ALEX SENEGAL CALÇADOS" width="74" height="74"><small id="welK">BEM-VINDO À ALEX</small><h3 id="welT">Como comprar</h3><p id="welS">Tênis nacionais e importados</p></div>
- <div class="wel-bd"><ul class="wel-l" id="welL"><li><i>1</i><span><b>Escolha o tênis e o tamanho</b>Veja as fotos, a cor e a numeração disponível.</span></li><li><i>2</i><span><b>Envie o pedido pelo WhatsApp</b>A mensagem já vai pronta com os itens e os seus dados.</span></li><li><i>3</i><span><b>Pague via Pix</b>Retire na loja do Brás ou receba em todo o Brasil. Atacado a partir de R$ 40.</span></li></ul><button type="button" class="btn btn-or" id="welBtn" data-close data-go-cat="todos">Ver catálogo</button><a class="btn btn-wa" id="welGo" href="#" target="_blank" rel="noopener noreferrer"><svg><use href="#i-wa"/></svg> <span id="welGoT">Tirar dúvidas no WhatsApp</span></a><button type="button" class="later" data-close>Fechar</button></div>
+ <div class="wel-bd"><ul class="wel-l" id="welL"><li><i>1</i><span><b>Escolha o tênis e o tamanho</b>Veja as fotos, a cor e a numeração disponível.</span></li><li><i>2</i><span><b>Envie o pedido pelo WhatsApp</b>A mensagem já vai pronta com os itens e os seus dados.</span></li><li><i>3</i><span><b>Pague via Pix</b>Retire na loja do Brás ou receba em todo o Brasil.</span></li></ul><button type="button" class="btn btn-or" id="welBtn" data-close data-go-cat="todos">Ver catálogo</button><a class="btn btn-wa" id="welGo" href="#" target="_blank" rel="noopener noreferrer"><svg><use href="#i-wa"/></svg> <span id="welGoT">Tirar dúvidas no WhatsApp</span></a><button type="button" class="later" data-close>Fechar</button></div>
 </div></div>
 <!-- login do lojista -->
 <div class="ov" id="lgOv" aria-hidden="true"><form class="dlg lg-box" id="lgForm" role="dialog" aria-modal="true" aria-labelledby="lgT" novalidate>
@@ -1642,6 +1650,7 @@ const LOJA = {
  whatsappTxt: '(11) 99100-7231',
  instagram: 'https://www.instagram.com/alexsenegal_calcados/',
  instagramUser: '@alexsenegal_calcados',
+ atacadoPreco: 54.99,      // preço inicial do atacado (o lojista troca no painel › Banner de atacado)
  atacadoMin: 6,            // pedido mínimo no atacado (pode misturar modelos, cores e tamanhos)
  // endereço para "Retirar na loja" — preencher com o endereço da Alex Senegal Calçados
  endereco: 'Rua Barão de Ladário, 420 – Shopping 25 Brás, Box BTC 17, 18 e 19 – Brás, São Paulo/SP',
@@ -1667,6 +1676,13 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const brl = v => (+v || 0).toLocaleString('pt-BR', {style: 'currency', currency: 'BRL'});
 const num = s => { s = String(s ?? '').trim().replace(/[R$\s]/g, ''); if (!s) return NaN; if (s.includes(',')) s = s.replace(/\./g, '').replace(',', '.'); return parseFloat(s); };
 const wa = txt => `https://wa.me/${LOJA.whatsapp}?text=${encodeURIComponent(txt)}`;
+// preço inicial do atacado: um só valor para o banner, o selo, a faixa do topo e a vitrine do Instagram
+const precoTxt = v => v > 0 ? brl(v).replace(/\u00a0/g, ' ').replace(/,00$/, '') : '';
+const atacTxt = v => v > 0 ? `Atacado a partir de ${precoTxt(v)}` : `Atacado a partir de ${LOJA.atacadoMin} peças`;
+const seloAtac = v => v > 0 ? `<small>Atacado</small><b${precoTxt(v).length > 6 ? ' class="lg"' : ''}>${precoTxt(v)}</b><small>a partir de</small>` : `<small>Atacado</small><b>${LOJA.atacadoMin}+</b><small>peças</small>`;
+const trocaAtac = (t, de, para) => String(t).split(atacTxt(de)).join(atacTxt(para));
+// textos antigos salvos com o preço errado (R$ 40)
+const semR40 = (t, v) => String(t).replace(/Atacado a partir de R\$\s?40(?!\d|[.,]\d)/g, atacTxt(v));
 const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const store = {get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }};
@@ -1783,6 +1799,11 @@ const DB = {
   if (p.id) await fs.updateDoc(fs.doc(db, 'products', p.id), {...data, image: null, updatedAt: fs.serverTimestamp()});
   else await fs.addDoc(fs.collection(db, 'products'), {...data, createdAt: Date.now(), updatedAt: fs.serverTimestamp()});
  },
+ // troca a categoria de vários tênis (usado ao excluir uma categoria)
+ async moveCat(lista) {
+  if (this.mode === 'demo') { const m = Object.fromEntries(lista); this.products = this.products.map(p => m[p.id] ? {...p, category: m[p.id]} : p); this._save(); this._onChange(this.products); return; }
+  const {fs, db} = this._fb; for (const [id, category] of lista) await fs.updateDoc(fs.doc(db, 'products', id), {category, updatedAt: fs.serverTimestamp()});
+ },
  async remove(id) {
   if (this.mode === 'demo') { this.products = this.products.filter(p => p.id !== id); this._save(); this._onChange(this.products); return; }
   const {fs, db} = this._fb; await fs.deleteDoc(fs.doc(db, 'products', id));
@@ -1888,7 +1909,7 @@ const priceOf = p => MODO === 'atacado' && hasWh(p) ? +p.wholesale : +p.price;
 /* =========================================================
    TOPO: faixa, links, menu
    ========================================================= */
-const TK_PADRAO = ['🚚 Enviamos para todo o Brasil', '💠 Pagamento via Pix', '📦 Atacado a partir de R$ 40', '🏬 Loja física no Brás · Shopping 25'];
+const TK_PADRAO = ['🚚 Enviamos para todo o Brasil', '💠 Pagamento via Pix', '📦 ' + atacTxt(LOJA.atacadoPreco), '🏬 Loja física no Brás · Shopping 25'];
 function pintaTk(lista) { const it = [...lista.map(esc), `<a href="${wa('Olá, Alex Senegal Calçados! Vim pelo site.')}" target="_blank" rel="noopener noreferrer">📲 WhatsApp${LOJA.whatsappTxt ? ' ' + LOJA.whatsappTxt : ''}</a>`, `<a href="${LOJA.instagram}" target="_blank" rel="noopener noreferrer">📸 Instagram ${LOJA.instagramUser}</a>`].map(t => `<span>${t}</span>`).join(''); $('tk').innerHTML = it + it.replace(/<a /g, '<a tabindex="-1" aria-hidden="true" '); }
 pintaTk(TK_PADRAO);
 ['hdIg','mnIg','igBtn','igPh','ftIg','ftIg2','fIg'].forEach(id => $(id).href = LOJA.instagram);
@@ -1922,7 +1943,7 @@ const SLIDES = [
  {tag: 'Chegou na parede', t: 'Air Jordan 4', p: 'Branco, cinza com respingos e a entressola preta: o clássico cimento. Consulte a numeração e garanta o seu.', cat: 'lancamentos', word: 'J4', art: 'img/jordan4-cement.webp', artAlt: 'Air Jordan 4 branco e cinza', d3: 1, g: 'radial-gradient(70% 90% at 72% 55%,#2a2a2a 0%,#151515 42%,#0b0b0b 75%)', msg: 'Olá, Alex Senegal Calçados! Quero saber do Air Jordan 4 branco e cinza.', cta: 'Ver lançamentos'}
 ];
 const slidesEl = $('slides'), dotsEl = $('dots'), heroEl = $('hero');
-slidesEl.innerHTML = SLIDES.map((s, i) => `<div class="slide${i ? '' : ' on'}${s.photo ? ' sl-ph' : ''}" role="group" aria-roledescription="banner" aria-label="${i + 1} de ${SLIDES.length}" ${i ? 'aria-hidden="true"' : ''}><div class="sl-bg" style="--g:${s.g}"><span class="sl-word" aria-hidden="true">${s.word}</span></div><div class="sl-in"><div class="sl-tx"><span class="sl-tag">${s.tag}</span><${i ? 'h2' : 'h1'} class="ttl">${s.t}</${i ? 'h2' : 'h1'}><p>${s.p}</p><div class="sl-act"><button class="btn btn-or" data-go-cat="${s.cat}">${s.cta || 'Ver mais'} <svg><use href="#i-arr"/></svg></button><a class="btn btn-wa" href="${wa(s.msg)}" target="_blank" rel="noopener noreferrer"><svg><use href="#i-wa"/></svg> ${s.waTxt || 'Falar no WhatsApp'}</a></div>${s.photo ? '<ul class="ph-facts"><li>Loja física no Brás</li><li>Atacado a partir de R$ 40</li><li>Envio para todo o Brasil</li></ul>' : ''}</div>${s.photo ? `<figure class="ph-fig"><div class="ph-frame"><img src="img/banner-caixas.webp" srcset="img/banner-caixas-m.webp 700w, img/banner-caixas.webp 1122w" sizes="(max-width:820px) 78vw, 430px" alt="Caixas de tênis de várias marcas" width="1122" height="1402" fetchpriority="high"></div><span class="ph-stk" aria-hidden="true"><small>Atacado</small><b>R$ 40</b><small>a partir de</small></span><figcaption>Box BTC 17 · 18 · 19<span>Shopping 25 Brás</span></figcaption></figure>` : s.model ? `<div class="sl-art sl-3d" style="--tone:${s.model.tone || '#FF6A00'}"><span class="fx-ring" aria-hidden="true"></span><span class="fx-ring r2" aria-hidden="true"></span><span class="fx-floor" aria-hidden="true"></span><img class="sl-poster" src="${s.model.src.replace('3d/', '3d/poster/').replace('.glb', '.webp')}" alt="" width="900" height="560" ${i ? 'loading="lazy"' : 'fetchpriority="high"'}><model-viewer data-src="${s.model.src}" alt="${s.model.alt}" camera-orbit="-40deg 72deg 105%" field-of-view="26deg" interaction-prompt="none" disable-zoom disable-pan disable-tap interpolation-decay="40" shadow-intensity="1.2" shadow-softness="0.8" exposure="${s.model.exp || 1.12}" tone-mapping="aces" environment-image="neutral" loading="lazy"></model-viewer><span class="fx-shine" aria-hidden="true"></span><span class="fx-spark s1" aria-hidden="true"></span><span class="fx-spark s2" aria-hidden="true"></span><span class="fx-spark s3" aria-hidden="true"></span><span class="sl-3d-ld" aria-hidden="true"></span><a class="sl-cred" href="${s.model.link}" target="_blank" rel="noopener noreferrer">${s.model.cred} · CC BY</a></div>` : `<div class="sl-art${s.art ? ' sl-af' : ''}${s.card ? ' sl-card' : ''}${s.d3 ? ' sl-d3' : ''}">${s.d3 ? `<div class="d3w"><div class="d3s">${Array.from({length: 12}, (_, k) => `<img class="d3l" ${i ? `data-orig="${s.art}" data-lz="${s.art}"` : `src="${s.art}"`} alt="" style="--z:${-(12 - k) * 1.6}px;--b:${(0.32 + k * 0.035).toFixed(2)}" decoding="async">`).join('')}<img ${i ? `data-orig="${s.art}" data-lz="${s.art}"` : `src="${s.art}" fetchpriority="high"`} alt="${s.artAlt || ''}" decoding="async"><span class="d3sh" style="--m:url(${s.art})"></span></div></div>` : `<img ${i ? `data-orig="${s.art || imgOf({image: 'svg:' + s.img})}" data-lz="${s.art || imgOf({image: 'svg:' + s.img})}"` : `src="${s.art || imgOf({image: 'svg:' + s.img})}" fetchpriority="high"`} alt="${s.artAlt || ''}" decoding="async">`}</div>`}</div></div>`).join('');
+slidesEl.innerHTML = SLIDES.map((s, i) => `<div class="slide${i ? '' : ' on'}${s.photo ? ' sl-ph' : ''}" role="group" aria-roledescription="banner" aria-label="${i + 1} de ${SLIDES.length}" ${i ? 'aria-hidden="true"' : ''}><div class="sl-bg" style="--g:${s.g}"><span class="sl-word" aria-hidden="true">${s.word}</span></div><div class="sl-in"><div class="sl-tx"><span class="sl-tag">${s.tag}</span><${i ? 'h2' : 'h1'} class="ttl">${s.t}</${i ? 'h2' : 'h1'}><p>${s.p}</p><div class="sl-act"><button class="btn btn-or" data-go-cat="${s.cat}">${s.cta || 'Ver mais'} <svg><use href="#i-arr"/></svg></button><a class="btn btn-wa" href="${wa(s.msg)}" target="_blank" rel="noopener noreferrer"><svg><use href="#i-wa"/></svg> ${s.waTxt || 'Falar no WhatsApp'}</a></div>${s.photo ? '<ul class="ph-facts"><li>Loja física no Brás</li><li data-atac="frase">${atacTxt(LOJA.atacadoPreco)}</li><li>Envio para todo o Brasil</li></ul>' : ''}</div>${s.photo ? `<figure class="ph-fig"><div class="ph-frame"><img src="img/banner-caixas.webp" srcset="img/banner-caixas-m.webp 700w, img/banner-caixas.webp 1122w" sizes="(max-width:820px) 78vw, 430px" alt="Caixas de tênis de várias marcas" width="1122" height="1402" fetchpriority="high"></div><span class="ph-stk" aria-hidden="true" data-atac="selo">${seloAtac(LOJA.atacadoPreco)}</span><figcaption>Box BTC 17 · 18 · 19<span>Shopping 25 Brás</span></figcaption></figure>` : s.model ? `<div class="sl-art sl-3d" style="--tone:${s.model.tone || '#FF6A00'}"><span class="fx-ring" aria-hidden="true"></span><span class="fx-ring r2" aria-hidden="true"></span><span class="fx-floor" aria-hidden="true"></span><img class="sl-poster" src="${s.model.src.replace('3d/', '3d/poster/').replace('.glb', '.webp')}" alt="" width="900" height="560" ${i ? 'loading="lazy"' : 'fetchpriority="high"'}><model-viewer data-src="${s.model.src}" alt="${s.model.alt}" camera-orbit="-40deg 72deg 105%" field-of-view="26deg" interaction-prompt="none" disable-zoom disable-pan disable-tap interpolation-decay="40" shadow-intensity="1.2" shadow-softness="0.8" exposure="${s.model.exp || 1.12}" tone-mapping="aces" environment-image="neutral" loading="lazy"></model-viewer><span class="fx-shine" aria-hidden="true"></span><span class="fx-spark s1" aria-hidden="true"></span><span class="fx-spark s2" aria-hidden="true"></span><span class="fx-spark s3" aria-hidden="true"></span><span class="sl-3d-ld" aria-hidden="true"></span><a class="sl-cred" href="${s.model.link}" target="_blank" rel="noopener noreferrer">${s.model.cred} · CC BY</a></div>` : `<div class="sl-art${s.art ? ' sl-af' : ''}${s.card ? ' sl-card' : ''}${s.d3 ? ' sl-d3' : ''}">${s.d3 ? `<div class="d3w"><div class="d3s">${Array.from({length: 12}, (_, k) => `<img class="d3l" ${i ? `data-orig="${s.art}" data-lz="${s.art}"` : `src="${s.art}"`} alt="" style="--z:${-(12 - k) * 1.6}px;--b:${(0.32 + k * 0.035).toFixed(2)}" decoding="async">`).join('')}<img ${i ? `data-orig="${s.art}" data-lz="${s.art}"` : `src="${s.art}" fetchpriority="high"`} alt="${s.artAlt || ''}" decoding="async"><span class="d3sh" style="--m:url(${s.art})"></span></div></div>` : `<img ${i ? `data-orig="${s.art || imgOf({image: 'svg:' + s.img})}" data-lz="${s.art || imgOf({image: 'svg:' + s.img})}"` : `src="${s.art || imgOf({image: 'svg:' + s.img})}" fetchpriority="high"`} alt="${s.artAlt || ''}" decoding="async">`}</div>`}</div></div>`).join('');
 dotsEl.innerHTML = SLIDES.map((s, i) => `<button role="tab" aria-label="Banner ${i + 1}: ${s.tag}" class="${i ? '' : 'on'}"></button>`).join('');
 let cur = 0, timer;
 const slideEls = [...slidesEl.children], dotEls = [...dotsEl.children];
@@ -2005,11 +2026,12 @@ restart();
 const BTN_DESTINOS = FILTROS.concat([['whatsapp', 'WhatsApp da loja']]);
 const CFG_PADRAO = {
  pop: {on: true, kick: 'BEM-VINDO À ALEX', titulo: 'Como comprar', sub: 'Tênis nacionais e importados',
-  passos: [['Escolha o tênis e o tamanho', 'Veja as fotos, a cor e a numeração disponível.'], ['Envie o pedido pelo WhatsApp', 'A mensagem já vai pronta com os itens e os seus dados.'], ['Pague via Pix', 'Retire na loja do Brás ou receba em todo o Brasil. Atacado a partir de R$ 40.']],
+  passos: [['Escolha o tênis e o tamanho', 'Veja as fotos, a cor e a numeração disponível.'], ['Envie o pedido pelo WhatsApp', 'A mensagem já vai pronta com os itens e os seus dados.'], ['Pague via Pix', 'Retire na loja do Brás ou receba em todo o Brasil.']],
   btn: 'Ver catálogo', btnWa: 'Tirar dúvidas no WhatsApp'},
  loja: {dias: 'seg-sab', abre: 7, fecha: 15, endereco: 'Rua Barão de Ladário, 420 · Brás · São Paulo/SP', box: 'Shopping 25 Brás · Box BTC 17, 18 e 19'},
  ft: {texto: 'Loja de tênis no Brás, no varejo e no atacado. Escolha no site e finalize o pedido pelo WhatsApp.', nota: 'Pedidos e pagamentos confirmados pelo WhatsApp.'},
  vc: {on: true, titulo: 'Veja o par *por vídeo*', texto: 'Não dá para vir ao Brás? A gente liga e mostra o tênis de perto: cor, costura, solado e a numeração na hora.'},
+ promo: {on: true, kick: 'Para quem revende', titulo: 'Atacado a partir de', preco: LOJA.atacadoPreco, texto: 'Ative o modo Atacado, monte o pedido e feche direto com a loja pelo WhatsApp.', btn: 'Ver preços de atacado'},
  tk: TK_PADRAO.join('\n'),
  banners: SLIDES.map(x => ({on: true, img: '', tag: x.tag, titulo: x.t.replace(/<em>(.*?)<\/em>/g, '*$1*'), texto: x.p, btn: x.cta || 'Ver mais', destino: x.cat, btnWa: x.waTxt || 'Falar no WhatsApp', msg: x.msg}))
 };
@@ -2020,12 +2042,15 @@ const CATS_BASE = {...CATS};
 const slugCat = t => norm(t).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 24);
 const limpaCats = l => { const vis = new Set(); return (Array.isArray(l) ? l : []).filter(x => x && typeof x.nome === 'string').map(x => ({id: slugCat(x.id || x.nome), nome: txt(x.nome, '', 24)})).filter(x => x.id && x.nome && !CATS_BASE[x.id] && !vis.has(x.id) && vis.add(x.id)).slice(0, 12); };
 const COR_CAT = 'radial-gradient(120% 90% at 80% 10%,#5a524a 0%,#26221f 50%,#141414 90%)';
-function aplicaCats(extra) {
- Object.keys(CATS).forEach(k => { if (!CATS_BASE[k]) delete CATS[k]; });
+function aplicaCats(extra, sem = []) {
+ Object.keys(CATS).forEach(k => { delete CATS[k]; });
+ Object.entries(CATS_BASE).forEach(([k, t]) => { if (!sem.includes(k)) CATS[k] = t; });
  extra.forEach(c => { CATS[c.id] = c.nome; });
  FILTROS.splice(0, FILTROS.length, ['todos', 'Todos'], ['lancamentos', 'Lançamentos'], ...Object.entries(CATS), ['ofertas', 'Ofertas']);
- const sel = $('fCat'); if (sel) { const v = sel.value; sel.innerHTML = Object.entries(CATS).map(([k, t]) => `<option value="${k}">${esc(t)}</option>`).join('') + '<option value="__nova">+ Criar nova categoria…</option>'; sel.value = CATS[v] ? v : (v === '__nova' ? '__nova' : 'corrida'); }
- try { STY.splice(4, STY.length, ...extra.map((c, i) => [c.id, COR_CAT, [1, 4, 6, 8, 10][i % 5]])); paintCounts(); render(); } catch (e) {}
+ BTN_DESTINOS.splice(0, BTN_DESTINOS.length, ...FILTROS, ['whatsapp', 'WhatsApp da loja']);
+ const sel = $('fCat'); if (sel) { const v = sel.value; sel.innerHTML = Object.entries(CATS).map(([k, t]) => `<option value="${k}">${esc(t)}</option>`).join('') + '<option value="__nova">+ Criar nova categoria…</option>'; sel.value = CATS[v] ? v : (v === '__nova' ? '__nova' : Object.keys(CATS)[0] || '__nova'); }
+ try { if (!FILTROS.some(f => f[0] === S.cat)) S.cat = 'todos';
+  STY.splice(0, STY.length, ...STY_BASE.filter(x => !sem.includes(x[0])), ...extra.map((c, i) => [c.id, COR_CAT, [1, 4, 6, 8, 10][i % 5]])); paintCounts(); render(); } catch (e) {}
 }
 const erroSalvar = e => { const c = String(e && e.code || '');
  if (/permission-denied|unauthenticated/.test(c)) return 'O Firebase não autorizou. Saia do painel, entre de novo e tente outra vez.';
@@ -2035,23 +2060,27 @@ const erroSalvar = e => { const c = String(e && e.code || '');
 async function novaCat(nome) {
  nome = txt(nome, '', 24); const id = slugCat(nome); if (!id) throw new Error('nome inválido');
  if (CATS[id]) return id;
- const novo = limpaCfg({...CFG, cats: [...CFG.cats, {id, nome}]}); await DB.saveCfg(novo); aplicaCfg(novo); return id;
+ const novo = limpaCfg(CATS_BASE[id] ? {...CFG, semCats: CFG.semCats.filter(k => k !== id)} : {...CFG, cats: [...CFG.cats, {id, nome}]}); await DB.saveCfg(novo); aplicaCfg(novo); return id;
 }
 const limpaCfg = c => {
  c = c && typeof c === 'object' ? c : {}; const P = CFG_PADRAO.pop, p = c.pop && typeof c.pop === 'object' ? c.pop : {};
+ const R = CFG_PADRAO.promo, r = c.promo && typeof c.promo === 'object' ? c.promo : {}, preco = r.preco === undefined ? R.preco : +r.preco > 0 && +r.preco < 100000 ? Math.round(+r.preco * 100) / 100 : null;
+ const cats = limpaCats(c.cats), semCats = (Array.isArray(c.semCats) ? c.semCats : []).filter((k, i, a) => CATS_BASE[k] && a.indexOf(k) === i);
+ const destinos = ['todos', 'lancamentos', 'ofertas', 'whatsapp', ...Object.keys(CATS_BASE).filter(k => !semCats.includes(k)), ...cats.map(x => x.id)];
  return {
-  cats: limpaCats(c.cats),
+  cats, semCats,
+  promo: {on: r.on !== false, kick: txt(r.kick, R.kick, 40), titulo: txt(r.titulo, R.titulo, 60), preco, texto: txt(r.texto, R.texto, 160), btn: txt(r.btn, R.btn, 30)},
   pop: {on: p.on !== false, kick: txt(p.kick, P.kick, 40), titulo: txt(p.titulo, P.titulo, 40), sub: txt(p.sub, P.sub, 80),
-   passos: P.passos.map((d, i) => { const x = Array.isArray(p.passos) && p.passos[i] ? p.passos[i] : []; return [txt(x[0] ?? x.t, d[0], 50), txt(x[1] ?? x.d, d[1], 140)]; }),
+   passos: P.passos.map((d, i) => { const x = Array.isArray(p.passos) && p.passos[i] ? p.passos[i] : []; return [txt(x[0] ?? x.t, d[0], 50), semR40(txt(x[1] ?? x.d, d[1], 140), preco)]; }),
    btn: txt(p.btn, P.btn, 30), btnWa: txt(p.btnWa, P.btnWa, 34)},
   loja: (() => { const D = CFG_PADRAO.loja, l = c.loja && typeof c.loja === 'object' ? c.loja : {}, h = (v, d) => Number.isInteger(+v) && +v >= 0 && +v <= 24 && v !== '' && v != null ? +v : d;
    const abre = h(l.abre, D.abre), fecha = h(l.fecha, D.fecha);
    return {dias: DIAS[l.dias] ? l.dias : D.dias, abre, fecha: fecha > abre ? fecha : D.fecha, endereco: txt(l.endereco, D.endereco, 90), box: txt(l.box, D.box, 90)}; })(),
   ft: {texto: txt(c.ft && c.ft.texto, CFG_PADRAO.ft.texto, 200), nota: txt(c.ft && c.ft.nota, CFG_PADRAO.ft.nota, 90)},
   vc: {on: !(c.vc && c.vc.on === false), titulo: txt(c.vc && c.vc.titulo, CFG_PADRAO.vc.titulo, 48), texto: txt(c.vc && c.vc.texto, CFG_PADRAO.vc.texto, 220)},
-  tk: (typeof c.tk === 'string' ? c.tk : CFG_PADRAO.tk).split('\n').map(x => x.replace(/[\u0000-\u001f]/g, '').trim().slice(0, 60)).filter(Boolean).slice(0, 8).join('\n') || CFG_PADRAO.tk,
+  tk: semR40(typeof c.tk === 'string' ? c.tk : CFG_PADRAO.tk, preco).split('\n').map(x => x.replace(/[\u0000-\u001f]/g, '').trim().slice(0, 60)).filter(Boolean).slice(0, 8).join('\n') || CFG_PADRAO.tk,
   banners: CFG_PADRAO.banners.map((d, i) => { const b = Array.isArray(c.banners) && c.banners[i] && typeof c.banners[i] === 'object' ? c.banners[i] : {};
-   return {on: b.on !== false, img: typeof b.img === 'string' && /^data:image\/(webp|jpeg|png);base64,[A-Za-z0-9+/=]+$/.test(b.img) && b.img.length <= 240000 ? b.img : '', tag: txt(b.tag, d.tag, 28), titulo: txt(b.titulo, d.titulo, 48), texto: txt(b.texto, d.texto, 180), btn: txt(b.btn, d.btn, 26), destino: BTN_DESTINOS.some(f => f[0] === b.destino) ? b.destino : d.destino, btnWa: txt(b.btnWa, d.btnWa, 26), msg: txt(b.msg, d.msg, 200)}; })
+   return {on: b.on !== false, img: typeof b.img === 'string' && /^data:image\/(webp|jpeg|png);base64,[A-Za-z0-9+/=]+$/.test(b.img) && b.img.length <= 240000 ? b.img : '', tag: txt(b.tag, d.tag, 28), titulo: txt(b.titulo, d.titulo, 48), texto: txt(b.texto, d.texto, 180), btn: txt(b.btn, d.btn, 26), destino: destinos.includes(b.destino) ? b.destino : destinos.includes(d.destino) ? d.destino : 'todos', btnWa: txt(b.btnWa, d.btnWa, 26), msg: txt(b.msg, d.msg, 200)}; })
  };
 };
 // *palavra* no título vira destaque laranja
@@ -2060,7 +2089,9 @@ let CFG = limpaCfg(null);
 function aplicaCfg(c) {
  CFG = limpaCfg(c);
  if (!CFG.banners.some(b => b.on)) CFG.banners[0].on = true;
- aplicaCats(CFG.cats);
+ aplicaCats(CFG.cats, CFG.semCats);
+ { const R = CFG.promo; $('promo').hidden = !R.on; $('prK').textContent = R.kick; $('prP').textContent = R.texto; $('prB').textContent = R.btn; $('prT').innerHTML = destaque(R.titulo) + (R.preco ? ` <b>${precoTxt(R.preco)}</b>` : '');
+  document.querySelectorAll('[data-atac]').forEach(e => { const m = e.dataset.atac; if (m === 'selo') e.innerHTML = seloAtac(R.preco); else e.textContent = m === 'curto' ? (R.preco ? precoTxt(R.preco) + '+' : LOJA.atacadoMin + '+ peças') : atacTxt(R.preco); }); }
  slideEls.forEach((el, i) => {
   const b = CFG.banners[i]; if (!b) return;
   el.querySelector('.sl-tag').textContent = b.tag;
@@ -2098,11 +2129,11 @@ let CFG_SUJO = false;
 const fldC = (nome, rot, val, max, extra = '') => `<label class="fld${extra.includes('full') ? ' full' : ''}"><span>${rot}</span>${max > 90 ? `<textarea class="inp" name="${nome}" maxlength="${max}">${esc(val)}</textarea>` : `<input class="inp" name="${nome}" maxlength="${max}" value="${esc(val)}">`}</label>`;
 function paintCfg() {
  const c = CFG, P = c.pop, NOMES = ['Banner das caixas', 'Air Force 1', 'Air Jordan 4'];
- CATS_ED = CFG.cats.map(x => ({...x})); BN_IMG = c.banners.map(b => b.img);
+ CATS_ED = Object.entries(CATS).map(([id, nome]) => ({id, nome})); MOVER = {}; BN_IMG = c.banners.map(b => b.img);
  const Lj = c.loja;
  $('cfgBody').innerHTML = `<div class="cfg-grp" data-g="site"><div class="cfg-hd"><b>Informações do site</b><p>Categorias, loja, horário, vídeo chamada, rodapé e avisos do topo.</p></div>
- <div class="cfg-c"><h4>Categorias</h4><p>As 4 primeiras são fixas. Crie outras para organizar o catálogo (ex.: Chuteira, Infantil, Chinelo). Também dá para criar na hora de cadastrar um tênis.</p>
-  <div class="cat-ed" id="catEd"></div>
+ <div class="cfg-c"><h4>Categorias</h4><p>Toque no × para excluir qualquer categoria. Se ela tiver tênis, você escolhe para onde eles vão. Crie outras para organizar o catálogo (ex.: Chuteira, Infantil, Chinelo).</p>
+  <div class="cat-ed" id="catEd"></div><div id="catMv"></div>
   <div class="cat-add"><input class="inp" id="catNova" maxlength="24" placeholder="Nome da nova categoria"><button type="button" class="btn btn-gh" id="catAdd">Adicionar</button></div></div>
  <div class="cfg-c"><h4>Loja e horário</h4><p>Aparece na seção da loja, no destaque de vídeo chamada e no rodapé. O aviso "Atendendo agora" segue este horário.</p>
   <div class="cfg-g"><label class="fld"><span>Dias de atendimento</span><select class="inp" name="lj_dias">${Object.entries(DIAS).map(([k, d]) => `<option value="${k}"${Lj.dias === k ? ' selected' : ''}>${d[1]}</option>`).join('')}</select></label>
@@ -2122,6 +2153,10 @@ function paintCfg() {
   ${fldC('pop_sub', 'Subtítulo', P.sub, 80, 'full')}
   ${P.passos.map(([t, d], i) => fldC(`pop_p${i}t`, `Passo ${i + 1} · título`, t, 50) + fldC(`pop_p${i}d`, `Passo ${i + 1} · texto`, d, 140)).join('')}
   ${fldC('pop_btn', 'Botão principal (abre o catálogo)', P.btn, 30)}${fldC('pop_btnWa', 'Botão do WhatsApp', P.btnWa, 34)}</div></div>
+ <div class="cfg-c" id="cf-promo"><h4>Banner de atacado</h4><p>Faixa clara logo abaixo do catálogo. O preço daqui também aparece no selo do primeiro banner, nos avisos do topo e na vitrine do Instagram.</p>
+  <div class="cfg-g"><label class="ck full"><input type="checkbox" name="pr_on"${c.promo.on ? ' checked' : ''}> Mostrar o banner de atacado</label>
+  ${fldC('pr_kick', 'Etiqueta', c.promo.kick, 40)}<label class="fld"><span>Atacado a partir de (R$) <small>vazio = não mostra preço</small></span><input class="inp" name="pr_preco" inputmode="decimal" maxlength="10" placeholder="54,99" value="${c.promo.preco ? c.promo.preco.toFixed(2).replace('.', ',') : ''}"></label>
+  ${fldC('pr_titulo', 'Título (o preço entra no final)', c.promo.titulo, 60, 'full')}${fldC('pr_texto', 'Mensagem', c.promo.texto, 160, 'full')}${fldC('pr_btn', 'Texto do botão', c.promo.btn, 30)}</div></div>
  ${c.banners.map((b, i) => `<div class="cfg-c" id="cf-b${i}"><h4>Banner ${i + 1} <small style="color:var(--mut);font-weight:500">· ${NOMES[i] || ''}</small></h4><p>Escreva a palavra entre asteriscos para ela ficar em destaque. Ex.: Ícone das *ruas*</p>
   <div class="cfg-g"><label class="ck full"><input type="checkbox" name="b${i}_on"${b.on ? ' checked' : ''}> Mostrar este banner no site</label>
   <div class="fld full bn-foto"><span>Foto do banner</span><div class="bn-row"><img src="${esc(BN_IMG[i] || slideEls[i].querySelector('.sl-art img')?.dataset.orig || slideEls[i].querySelector('.sl-art img')?.getAttribute('src') || 'img/banner-caixas-m.webp')}" alt="" data-bnprev="${i}"><div><label class="btn btn-gh bn-up"><input type="file" accept="image/*" data-bnfile="${i}" hidden>Trocar foto</label>${BN_IMG[i] ? `<button type="button" class="btn btn-gh" data-bnreset="${i}">Voltar à foto original</button>` : ''}<small>Use foto do tênis com fundo limpo ou recortado. O site reduz o arquivo sozinho.</small></div></div></div>${fldC(`b${i}_tag`, 'Etiqueta', b.tag, 28)}${fldC(`b${i}_titulo`, 'Título', b.titulo, 48)}
@@ -2134,20 +2169,34 @@ function paintCfg() {
 let BN_IMG = [];
 function pintaVitNav() {
  const nv = $('vitNav'), f = $('cfgForm').elements; if (!nv) return;
- const it = [['cf-pop', 'Pop-up', f.pop_on && f.pop_on.checked]].concat(CFG.banners.map((b, i) => [`cf-b${i}`, `Banner ${i + 1}`, f[`b${i}_on`] && f[`b${i}_on`].checked]));
+ const it = [['cf-pop', 'Pop-up', f.pop_on && f.pop_on.checked], ['cf-promo', 'Atacado', f.pr_on && f.pr_on.checked]].concat(CFG.banners.map((b, i) => [`cf-b${i}`, `Banner ${i + 1}`, f[`b${i}_on`] && f[`b${i}_on`].checked]));
  nv.innerHTML = it.map(([id, t, on]) => `<button type="button" data-go="${id}"><i class="${on ? 'on' : ''}"></i>${t}<small>${on ? 'no ar' : 'desligado'}</small></button>`).join('');
 }
 $('cfgForm').addEventListener('click', e => { const g = e.target.closest('[data-go]'); if (g) { const el = $(g.dataset.go); if (el) el.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'}); } });
 $('cfgForm').addEventListener('change', e => { if (e.target.matches('[name=pop_on],[name$=_on]')) pintaVitNav(); });
-let CATS_ED = [];
+let CATS_ED = [], MOVER = {};   // MOVER: categoria excluída -> categoria que recebe os tênis (só vale ao salvar)
+const catDe = p => MOVER[p.category] || p.category;
 function pintaCatEd() {
- const el = $('catEd'); if (!el) return;
- el.innerHTML = Object.entries(CATS_BASE).map(([k, t]) => `<span class="cat-ch fix">${esc(t)}</span>`).join('') + CATS_ED.map((c, i) => `<span class="cat-ch">${esc(c.nome)}<button type="button" data-rmcat="${i}" aria-label="Remover ${esc(c.nome)}">×</button></span>`).join('');
+ const el = $('catEd'); if (!el) return; $('catMv').innerHTML = '';
+ el.innerHTML = CATS_ED.map((c, i) => { const n = ALL.filter(p => catDe(p) === c.id).length; return `<span class="cat-ch">${esc(c.nome)}${n ? ` <small>${n}</small>` : ''}<button type="button" data-rmcat="${i}" aria-label="Excluir ${esc(c.nome)}">×</button></span>`; }).join('');
+}
+function tiraCat(i, para) {
+ const c = CATS_ED[i]; if (!c) return;
+ if (para) { Object.keys(MOVER).forEach(k => { if (MOVER[k] === c.id) MOVER[k] = para; }); MOVER[c.id] = para; }
+ CATS_ED.splice(i, 1); CFG_SUJO = true; pintaCatEd(); toast(`"${c.nome}" excluída. Toque em Salvar alterações.`);
 }
 $('cfgForm').addEventListener('click', e => {
  const rm = e.target.closest('[data-rmcat]');
- if (rm) { const c = CATS_ED[+rm.dataset.rmcat], n = ALL.filter(p => p.category === c.id).length; if (n) { toast(`Mova os ${n} tênis de "${c.nome}" para outra categoria antes de remover`); return; } CATS_ED.splice(+rm.dataset.rmcat, 1); CFG_SUJO = true; pintaCatEd(); return; }
- if (e.target.closest('#catAdd')) { const i = $('catNova'), nome = i.value.trim(), id = slugCat(nome); if (!id) return; if (CATS_BASE[id] || CATS_ED.some(c => c.id === id)) { toast('Essa categoria já existe'); return; } CATS_ED.push({id, nome: nome.slice(0, 24)}); i.value = ''; CFG_SUJO = true; pintaCatEd(); toast('Categoria adicionada. Toque em Salvar alterações.'); }
+ if (rm) {
+  const i = +rm.dataset.rmcat, c = CATS_ED[i], n = ALL.filter(p => catDe(p) === c.id).length;
+  if (CATS_ED.length < 2) { toast('Deixe pelo menos uma categoria. Crie outra antes de excluir esta.'); return; }
+  if (!n) { tiraCat(i); return; }
+  $('catMv').innerHTML = `<div class="cat-mv"><p><b>${esc(c.nome)}</b> tem ${n} ${n === 1 ? 'tênis' : 'tênis cadastrados'}. Para qual categoria ${n === 1 ? 'ele vai' : 'eles vão'}?</p><select class="inp" id="catPara" aria-label="Mover para">${CATS_ED.filter(x => x.id !== c.id).map(x => `<option value="${esc(x.id)}">${esc(x.nome)}</option>`).join('')}</select><button type="button" class="btn btn-or" id="catMvOk" data-i="${i}">Mover e excluir</button><button type="button" class="btn btn-gh" id="catMvNo">Cancelar</button></div>`;
+  return;
+ }
+ if (e.target.closest('#catMvNo')) { $('catMv').innerHTML = ''; return; }
+ const ok = e.target.closest('#catMvOk'); if (ok) { tiraCat(+ok.dataset.i, $('catPara').value); return; }
+ if (e.target.closest('#catAdd')) { const i = $('catNova'), nome = i.value.trim(), id = slugCat(nome); if (!id) return; if (CATS_ED.some(c => c.id === id)) { toast('Essa categoria já existe'); return; } if (CATS_ED.filter(c => !CATS_BASE[c.id]).length >= 12 && !CATS_BASE[id]) { toast('Limite de 12 categorias novas. Exclua uma antes.'); return; } CATS_ED.push({id, nome: CATS_BASE[id] || nome.slice(0, 24)}); i.value = ''; CFG_SUJO = true; pintaCatEd(); toast('Categoria adicionada. Toque em Salvar alterações.'); }
 });
 $('cfgForm').addEventListener('input', () => { CFG_SUJO = true; });
 $('cfgForm').addEventListener('change', async e => {
@@ -2161,23 +2210,29 @@ $('cfgForm').addEventListener('click', e => { const r = e.target.closest('[data-
 $('cfgForm').addEventListener('submit', async e => {
  e.preventDefault(); if (!DB.admin) return;
  const f = $('cfgForm').elements, v = n => f[n] ? f[n].value : undefined;
- const novo = limpaCfg({cats: CATS_ED, loja: {dias: v('lj_dias'), abre: v('lj_abre'), fecha: v('lj_fecha'), endereco: v('lj_endereco'), box: v('lj_box')}, ft: {texto: v('ft_texto'), nota: v('ft_nota')}, vc: {on: f.vc_on.checked, titulo: v('vc_titulo'), texto: v('vc_texto')}, tk: v('tk'), pop: {on: f.pop_on.checked, kick: v('pop_kick'), titulo: v('pop_titulo'), sub: v('pop_sub'), passos: [0, 1, 2].map(i => [v(`pop_p${i}t`), v(`pop_p${i}d`)]), btn: v('pop_btn'), btnWa: v('pop_btnWa')},
-  banners: CFG.banners.map((_, i) => ({on: f[`b${i}_on`].checked, img: BN_IMG[i] || '', tag: v(`b${i}_tag`), titulo: v(`b${i}_titulo`), texto: v(`b${i}_texto`), btn: v(`b${i}_btn`), destino: v(`b${i}_destino`), btnWa: v(`b${i}_btnWa`), msg: v(`b${i}_msg`)}))});
+ const prRaw = v('pr_preco').trim(), prNum = prRaw ? num(prRaw) : null;
+ if (prRaw && !(prNum > 0)) { $('cfgErr').textContent = 'Confira o preço do banner de atacado. Ex.: 54,99'; return; }
+ const de = CFG.promo.preco, at = t => trocaAtac(t, de, prNum);   // mudou o preço: atualiza também a faixa do topo e o pop-up
+ const novo = limpaCfg({cats: CATS_ED.filter(x => !CATS_BASE[x.id]), semCats: Object.keys(CATS_BASE).filter(k => !CATS_ED.some(x => x.id === k)),
+  promo: {on: f.pr_on.checked, kick: v('pr_kick'), titulo: v('pr_titulo'), preco: prNum, texto: v('pr_texto'), btn: v('pr_btn')}, loja: {dias: v('lj_dias'), abre: v('lj_abre'), fecha: v('lj_fecha'), endereco: v('lj_endereco'), box: v('lj_box')}, ft: {texto: v('ft_texto'), nota: v('ft_nota')}, vc: {on: f.vc_on.checked, titulo: v('vc_titulo'), texto: v('vc_texto')}, tk: at(v('tk')), pop: {on: f.pop_on.checked, kick: v('pop_kick'), titulo: v('pop_titulo'), sub: v('pop_sub'), passos: [0, 1, 2].map(i => [v(`pop_p${i}t`), at(v(`pop_p${i}d`))]), btn: v('pop_btn'), btnWa: v('pop_btnWa')},
+  banners: CFG.banners.map((_, i) => ({on: f[`b${i}_on`].checked, img: BN_IMG[i] || '', tag: v(`b${i}_tag`), titulo: v(`b${i}_titulo`), texto: v(`b${i}_texto`), btn: v(`b${i}_btn`), destino: MOVER[v(`b${i}_destino`)] || v(`b${i}_destino`), btnWa: v(`b${i}_btnWa`), msg: v(`b${i}_msg`)}))});
  $('cfgSave').disabled = true; $('cfgSave').textContent = 'Salvando…';
- try { await DB.saveCfg(novo); CFG_SUJO = false; aplicaCfg(novo); paintCfg(); toast('Site atualizado'); }
+ try { const mv = ALL.filter(p => MOVER[p.category]); await DB.moveCat(mv.map(p => [p.id, MOVER[p.category]])); await DB.saveCfg(novo); MOVER = {}; CFG_SUJO = false; aplicaCfg(novo); paintCfg(); toast('Site atualizado'); }
  catch (err) { console.error(err); $('cfgErr').textContent = erroSalvar(err); }
  finally { $('cfgSave').disabled = false; $('cfgSave').textContent = 'Salvar alterações'; }
 });
-$('cfgReset').addEventListener('click', () => { const b = $('cfgReset'); if (b.dataset.ok !== '1') { b.dataset.ok = '1'; b.textContent = 'Tem certeza? Toque de novo'; setTimeout(() => { b.dataset.ok = ''; b.textContent = 'Restaurar textos originais'; }, 3000); return; } b.dataset.ok = ''; b.textContent = 'Restaurar textos originais'; CFG = limpaCfg({cats: CFG.cats}); paintCfg(); CFG_SUJO = true; toast('Textos originais carregados. Toque em Salvar para aplicar.'); });
+$('cfgReset').addEventListener('click', () => { const b = $('cfgReset'); if (b.dataset.ok !== '1') { b.dataset.ok = '1'; b.textContent = 'Tem certeza? Toque de novo'; setTimeout(() => { b.dataset.ok = ''; b.textContent = 'Restaurar textos originais'; }, 3000); return; } b.dataset.ok = ''; b.textContent = 'Restaurar textos originais'; CFG = limpaCfg({cats: CFG.cats, semCats: CFG.semCats, promo: {preco: CFG.promo.preco}}); paintCfg(); CFG_SUJO = true; toast('Textos originais carregados. Toque em Salvar para aplicar.'); });
 
 /* =========================================================
    CATEGORIAS E CATÁLOGO
    ========================================================= */
-const STY = [['corrida', 'radial-gradient(120% 90% at 80% 10%,#e07a3a 0%,#5a2c10 45%,#1a1a1a 85%)', 0], ['casual', 'radial-gradient(120% 90% at 80% 10%,#6b6b6b 0%,#2a2a2a 50%,#141414 90%)', 1], ['basquete', 'radial-gradient(120% 90% at 80% 10%,#c8102e 0%,#4a0612 50%,#141414 90%)', 5], ['skate', 'radial-gradient(120% 90% at 80% 10%,#1f6f5c 0%,#0c2a23 50%,#141414 90%)', 7]];
+const STY_BASE = [['corrida', 'radial-gradient(120% 90% at 80% 10%,#e07a3a 0%,#5a2c10 45%,#1a1a1a 85%)', 0], ['casual', 'radial-gradient(120% 90% at 80% 10%,#6b6b6b 0%,#2a2a2a 50%,#141414 90%)', 1], ['basquete', 'radial-gradient(120% 90% at 80% 10%,#c8102e 0%,#4a0612 50%,#141414 90%)', 5], ['skate', 'radial-gradient(120% 90% at 80% 10%,#1f6f5c 0%,#0c2a23 50%,#141414 90%)', 7]];
 // capa da categoria: foto do primeiro tênis lançado nela (o cadastro mais antigo). Sem tênis cadastrado, fica o desenho.
 const lancadoEm = p => +p.createdAt || -(+p.order) || Infinity;
 const capaCat = k => ALL.filter(p => p.category === k && isPhoto(p)).reduce((a, p) => !a || lancadoEm(p) < lancadoEm(a) ? p : a, null);
+const STY = STY_BASE.slice();
 const paintCounts = () => {
+ $('styles').style.setProperty('--cols', STY.length <= 3 ? 3 : STY.length === 5 ? 5 : STY.length === 6 || STY.length === 9 ? 3 : 4);
  $('styles').innerHTML = STY.map(([k, g, ci], i) => { const n = countOf(k), capa = capaCat(k); return `<button class="sty${capa ? ' sty-ft' : ''}" style="--g:${g}" data-go-cat="${k}"><span class="sty-n">${String(i + 1).padStart(2, '0')}</span><img src="${capa ? esc(imgOf(capa)) : imgOf({image: 'svg:' + ci})}" alt="" loading="lazy" decoding="async"><h3>${CATS[k]}</h3><small>${n ? `${n} ${n === 1 ? 'modelo' : 'modelos'}` : 'Ver modelos'}<i><svg><use href="#i-arr"/></svg></i></small></button>`; }).join('');
  $('mnavCats').innerHTML = FILTROS.filter(f => f[0] !== 'todos').map(([k, t]) => `<button class="cat" data-cat="${k}" data-go-cat="${k}">${t}<small>${countOf(k)}</small></button>`).join('');
  $('chips').innerHTML = FILTROS.map(([k, t]) => `<button class="chip${S.cat === k ? ' on' : ''}" role="tab" aria-selected="${S.cat === k}" data-cat="${k}">${t} <span style="opacity:.55;font-weight:500">${countOf(k)}</span></button>`).join('');
@@ -2576,7 +2631,7 @@ const fmt = v => v == null || v === '' ? '' : (+v).toFixed(2).replace('.', ',');
 function openForm(p) {
  FM = {id: p ? p.id : null, images: p ? imgsOf(p).slice(0, 3) : [], order: p ? p.order : undefined};
  $('fmT').textContent = p ? 'Editar tênis' : 'Cadastrar tênis';
- $('fName').value = p ? p.name : ''; $('fCat').value = p && CATS[p.category] ? p.category : 'corrida'; $('fNewCatW').hidden = true; $('fNewCat').value = ''; $('fStkV').value = ''; STK_ULT = null; $('fColor').value = p ? (p.color || '') : '';
+ $('fName').value = p ? p.name : ''; $('fCat').value = p && CATS[p.category] ? p.category : Object.keys(CATS)[0] || '__nova'; $('fNewCatW').hidden = $('fCat').value !== '__nova'; $('fNewCat').value = ''; $('fStkV').value = ''; STK_ULT = null; $('fColor').value = p ? (p.color || '') : '';
  $('fPrice').value = p ? fmt(p.price) : ''; $('fOld').value = p ? fmt(p.oldPrice) : ''; $('fWh').value = p ? fmt(p.wholesale) : ''; $('fTag').value = p ? (p.tag || '') : '';
  $('fNew').checked = p ? !!p.isNew : false; $('fDesc').value = p ? (p.description || '') : '';
  const legado = p && !hasStock(p);
