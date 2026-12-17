@@ -29,7 +29,7 @@ Os dados do `firebaseConfig` são públicos por natureza (não são senha). Quem
 - WhatsApp: (11) 99100-7231
 - Instagram: @alexsenegal_calcados
 - Endereço: Shopping 25 Brás, Rua Barão de Ladário 420, Box BTC 17, 18 e 19
-- Horário: seg a sex, 7h às 15h
+- Horário: seg a sáb, 7h às 15h
 
 ## Estoque e pedidos
 - Cada pedido chega no painel como **Novo**. O estoque ainda não mexe.

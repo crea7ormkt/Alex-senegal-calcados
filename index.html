@@ -18,11 +18,11 @@
 <meta property="og:url" content="https://alex-senegal-calcados.onrender.com/">
 <meta property="og:title" content="ALEX SENEGAL CALÇADOS · Tênis nacionais e importados">
 <meta property="og:description" content="Escolha o seu tênis no site e finalize pelo WhatsApp. Pix, retirada na loja ou envio para todo o Brasil e atacado a partir de R$ 40.">
-<meta property="og:image" content="https://alex-senegal-calcados.onrender.com/img/og.jpg">
+<meta property="og:image" content="https://alex-senegal-calcados.onrender.com/img/og.jpg?v=2">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="ALEX SENEGAL CALÇADOS: tênis que viram estilo">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://alex-senegal-calcados.onrender.com/img/og.jpg">
+<meta name="twitter:image" content="https://alex-senegal-calcados.onrender.com/img/og.jpg?v=2">
 <link rel="manifest" href="manifest.webmanifest">
 <style>
 :root{--bg:#0a0a0a;--card:#1a1a1a;--card2:#222;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);--or:#FF6A00;--or2:#FF8A3D;--txt:#f5f5f5;--mut:#a3a3a3;--mut2:#737373;--wa:#25D366;--r:18px;--hd:72px;--ease:cubic-bezier(.2,.8,.2,1)}
@@ -799,7 +799,6 @@ h2{font-size:clamp(38px,5.4vw,68px)}
 /* rodapé */
 .ft{border-top:2px solid var(--or)}
 .ft-mt{margin:14px 0 0;color:#fff;font:italic 800 20px/1.1 "Barlow Condensed",Impact,sans-serif;text-transform:uppercase}
-.ft-cr a{color:var(--or);font-weight:700}
 /* abertura */
 html #ldm{background:radial-gradient(60% 50% at 50% 55%,rgba(255,106,0,.22),transparent 70%),#0b0b0b}
 html #ldm .ldm-name span{color:var(--or)}
@@ -937,7 +936,14 @@ html .lj-l svg,html .ft-cont svg,html .c-cat,html .c-at,html .wel-l i{color:#bdb
 html .wel-l i{background:rgba(255,255,255,.07)}
 html .pr-k{color:#f2eee6}
 html .ft-logo img{box-shadow:0 18px 40px -18px rgba(255,255,255,.18)}
-html .ft-cr a{color:#f2eee6}
+/* assinatura da Crea7or */
+.ft-dev{display:flex;justify-content:center;margin-top:44px}
+.ft .ft-dev a{display:flex;align-items:center;justify-content:center;gap:14px 24px;flex-wrap:wrap;padding:18px 30px;border:1px solid var(--line2);border-radius:18px;background:#101010;color:#bdb6aa;font-size:14px;font-weight:600;transition:border-color .2s,background .2s}
+.ft .ft-dev a:hover{border-color:#f2eee6;background:#161616;color:#f2eee6}
+.ft .ft-dev a:focus-visible{outline:2px solid #f2eee6;outline-offset:3px}
+.ft-dev img{display:block;width:auto;height:52px}
+.ft-dev+.ft-b{margin-top:28px}
+@media(max-width:520px){.ft-dev a{width:100%;flex-direction:column}}
 html .card:hover{border-color:rgba(242,238,230,.45)}
 html .c-img::after{background:radial-gradient(closest-side,rgba(0,0,0,.35),transparent)}
 html .step:hover{border-color:rgba(242,238,230,.35)}
@@ -1372,7 +1378,7 @@ html.ldm-on,html.ldm-on body{overflow:hidden!important}
      <li><b>3</b>Você vê ao vivo e fecha</li>
     </ol>
     <div class="vc-hr">
-     <div><small>Horário de atendimento</small><strong id="vcDias">Seg a sex</strong><strong id="vcHoras">7h às 15h</strong></div>
+     <div><small>Horário de atendimento</small><strong id="vcDias">Seg a sáb</strong><strong id="vcHoras">7h às 15h</strong></div>
      <span class="vc-now" id="vcNow" hidden><i></i><span></span></span>
     </div>
     <a class="btn btn-vc2" id="vcBtn" href="#" target="_blank" rel="noopener noreferrer"><svg><use href="#i-vc"/></svg> Agendar vídeo chamada</a>
@@ -1430,7 +1436,7 @@ html.ldm-on,html.ldm-on body{overflow:hidden!important}
    <ul class="lj-l">
     <li><svg><use href="#i-pin"/></svg><span><b>Endereço</b><span id="ljEnd">Rua Barão de Ladário, 420 · Brás · São Paulo/SP</span></span></li>
     <li><svg><use href="#i-bag"/></svg><span><b>Onde fica</b><span id="ljBox">Shopping 25 Brás · Box BTC 17, 18 e 19</span></span></li>
-    <li><svg><use href="#i-clock"/></svg><span><b>Horário</b><span id="ljHr">Segunda a sexta · 7h às 15h</span></span></li>
+    <li><svg><use href="#i-clock"/></svg><span><b>Horário</b><span id="ljHr">Segunda a sábado · 7h às 15h</span></span></li>
     <li><svg><use href="#i-wa"/></svg><span><b>Atendimento</b>Na loja, pelo WhatsApp e por vídeo chamada</span></li>
    </ul>
    <div class="sl-act"><a class="btn btn-or" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Bar%C3%A3o+de+Lad%C3%A1rio%2C+420+-+Br%C3%A1s%2C+S%C3%A3o+Paulo+-+SP" target="_blank" rel="noopener noreferrer"><svg><use href="#i-pin"/></svg> Como chegar</a><a class="btn btn-gh" id="ljWa" href="#" target="_blank" rel="noopener noreferrer"><svg><use href="#i-wa"/></svg> Falar com a loja</a><a class="btn btn-gh" id="ljVc" href="#" target="_blank" rel="noopener noreferrer"><svg><use href="#i-vc"/></svg> Vídeo chamada</a></div>
@@ -1505,9 +1511,10 @@ html.ldm-on,html.ldm-on body{overflow:hidden!important}
   <div class="ft-g">
    <div><a class="logo ft-logo" href="#topo" aria-label="ALEX SENEGAL CALÇADOS"><img src="img/logo.webp" alt="Logo ALEX SENEGAL CALÇADOS – Nacionais e Importados" width="110" height="110"></a><p id="ftTx" style="max-width:34ch;margin:0">Loja de tênis no Brás, no varejo e no atacado. Escolha no site e finalize o pedido pelo WhatsApp.</p><div class="ft-soc"><a class="ib" id="ftIg" href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a><a class="ib" id="ftWa" href="#" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a></div></div>
    <div><h4>Ajuda</h4><ul id="ftHelp"></ul></div>
-   <div><h4>Contato</h4><ul class="ft-cont"><li><svg><use href="#i-wa"/></svg><a id="ftWa2" href="#" target="_blank" rel="noopener noreferrer">Fale no WhatsApp</a></li><li><svg><use href="#i-ig"/></svg><a id="ftIg2" href="#" target="_blank" rel="noopener noreferrer">@alexsenegal_calcados</a></li><li><svg><use href="#i-clock"/></svg><span id="ftHr">Seg a sex · 7h às 15h</span></li><li><svg><use href="#i-pin"/></svg><span id="ftEnd">Rua Barão de Ladário, 420 · Shopping 25 Brás · Box BTC 17, 18 e 19</span></li></ul></div>
+   <div><h4>Contato</h4><ul class="ft-cont"><li><svg><use href="#i-wa"/></svg><a id="ftWa2" href="#" target="_blank" rel="noopener noreferrer">Fale no WhatsApp</a></li><li><svg><use href="#i-ig"/></svg><a id="ftIg2" href="#" target="_blank" rel="noopener noreferrer">@alexsenegal_calcados</a></li><li><svg><use href="#i-clock"/></svg><span id="ftHr">Seg a sáb · 7h às 15h</span></li><li><svg><use href="#i-pin"/></svg><span id="ftEnd">Rua Barão de Ladário, 420 · Shopping 25 Brás · Box BTC 17, 18 e 19</span></li></ul></div>
   </div>
-  <div class="ft-b"><span>© <span id="yr">2026</span> ALEX SENEGAL CALÇADOS. Todos os direitos reservados.</span><span class="ft-cr">Site desenvolvido por <a href="https://www.instagram.com/crea7or_mkt/" target="_blank" rel="noopener noreferrer">Crea7or</a></span><span id="ftNota">Pedidos e pagamentos confirmados pelo WhatsApp.</span><button type="button" class="ft-top" id="ftTop" aria-label="Voltar ao topo da página">Voltar ao topo <svg><use href="#i-arr"/></svg></button></div>
+  <div class="ft-dev"><a href="https://www.instagram.com/crea7or_mkt/" target="_blank" rel="noopener noreferrer" aria-label="Site desenvolvido por Crea7or, abrir o Instagram"><span>Site desenvolvido por</span><img src="img/crea7or.webp" alt="Crea7or" width="408" height="120" loading="lazy"></a></div>
+  <div class="ft-b"><span>© <span id="yr">2026</span> ALEX SENEGAL CALÇADOS. Todos os direitos reservados.</span><span id="ftNota">Pedidos e pagamentos confirmados pelo WhatsApp.</span><button type="button" class="ft-top" id="ftTop" aria-label="Voltar ao topo da página">Voltar ao topo <svg><use href="#i-arr"/></svg></button></div>
  </div>
 </footer>
 
@@ -1628,7 +1635,7 @@ const LOJA = {
  whatsappTxt: '(11) 99100-7231',
  instagram: 'https://www.instagram.com/alexsenegal_calcados/',
  instagramUser: '@alexsenegal_calcados',
- atacadoMin: 6,            // PENDENTE: confirmar com o Alex o mínimo de peças no atacado · pedido mínimo no atacado (pode misturar modelos, cores e tamanhos)
+ atacadoMin: 6,            // pedido mínimo no atacado (pode misturar modelos, cores e tamanhos)
  // endereço para "Retirar na loja" — preencher com o endereço da Alex Senegal Calçados
  endereco: 'Rua Barão de Ladário, 420 – Shopping 25 Brás, Box BTC 17, 18 e 19 – Brás, São Paulo/SP',
  // formas de envio que o cliente pode escolher (o valor é cotado pelo vendedor no WhatsApp)
@@ -1991,7 +1998,7 @@ const CFG_PADRAO = {
  pop: {on: true, kick: 'BEM-VINDO À ALEX', titulo: 'Como comprar', sub: 'Tênis nacionais e importados',
   passos: [['Escolha o tênis e o tamanho', 'Veja as fotos, a cor e a numeração disponível.'], ['Envie o pedido pelo WhatsApp', 'A mensagem já vai pronta com os itens e os seus dados.'], ['Pague via Pix', 'Retire na loja do Brás ou receba em todo o Brasil. Atacado a partir de R$ 40.']],
   btn: 'Ver catálogo', btnWa: 'Tirar dúvidas no WhatsApp'},
- loja: {dias: 'seg-sex', abre: 7, fecha: 15, endereco: 'Rua Barão de Ladário, 420 · Brás · São Paulo/SP', box: 'Shopping 25 Brás · Box BTC 17, 18 e 19'},
+ loja: {dias: 'seg-sab', abre: 7, fecha: 15, endereco: 'Rua Barão de Ladário, 420 · Brás · São Paulo/SP', box: 'Shopping 25 Brás · Box BTC 17, 18 e 19'},
  ft: {texto: 'Loja de tênis no Brás, no varejo e no atacado. Escolha no site e finalize o pedido pelo WhatsApp.', nota: 'Pedidos e pagamentos confirmados pelo WhatsApp.'},
  vc: {on: true, titulo: 'Veja o par *por vídeo*', texto: 'Não dá para vir ao Brás? A gente liga e mostra o tênis de perto: cor, costura, solado e a numeração na hora.'},
  tk: TK_PADRAO.join('\n'),
