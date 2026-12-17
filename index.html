@@ -936,6 +936,13 @@ html .lj-l svg,html .ft-cont svg,html .c-cat,html .c-at,html .wel-l i{color:#bdb
 html .wel-l i{background:rgba(255,255,255,.07)}
 html .pr-k{color:#f2eee6}
 html .ft-logo img{box-shadow:0 18px 40px -18px rgba(255,255,255,.18)}
+/* categoria com foto real do tênis */
+.sty.sty-ft::before{background:#141414}
+.sty.sty-ft::after{display:none}
+.sty.sty-ft img{inset:0 0 auto 0;width:100%;height:calc(100% - 126px);object-fit:cover;object-position:50% 50%;transform:none;filter:none;background:#f2f2f2}
+.sty.sty-ft:hover img{transform:scale(1.04);transform-origin:50% 100%}
+.sty.sty-ft .sty-n{color:#3a3a3a}
+@media(max-width:520px){.sty.sty-ft img{height:calc(100% - 94px)}}
 /* assinatura da Crea7or */
 .ft-dev{display:flex;justify-content:center;margin-top:44px}
 .ft .ft-dev a{display:flex;align-items:center;justify-content:center;gap:14px 24px;flex-wrap:wrap;padding:18px 30px;border:1px solid var(--line2);border-radius:18px;background:#101010;color:#bdb6aa;font-size:14px;font-weight:600;transition:border-color .2s,background .2s}
@@ -2167,8 +2174,11 @@ $('cfgReset').addEventListener('click', () => { const b = $('cfgReset'); if (b.d
    CATEGORIAS E CATÁLOGO
    ========================================================= */
 const STY = [['corrida', 'radial-gradient(120% 90% at 80% 10%,#e07a3a 0%,#5a2c10 45%,#1a1a1a 85%)', 0], ['casual', 'radial-gradient(120% 90% at 80% 10%,#6b6b6b 0%,#2a2a2a 50%,#141414 90%)', 1], ['basquete', 'radial-gradient(120% 90% at 80% 10%,#c8102e 0%,#4a0612 50%,#141414 90%)', 5], ['skate', 'radial-gradient(120% 90% at 80% 10%,#1f6f5c 0%,#0c2a23 50%,#141414 90%)', 7]];
+// capa da categoria: foto do primeiro tênis lançado nela (o cadastro mais antigo). Sem tênis cadastrado, fica o desenho.
+const lancadoEm = p => +p.createdAt || -(+p.order) || Infinity;
+const capaCat = k => ALL.filter(p => p.category === k && isPhoto(p)).reduce((a, p) => !a || lancadoEm(p) < lancadoEm(a) ? p : a, null);
 const paintCounts = () => {
- $('styles').innerHTML = STY.map(([k, g, ci], i) => { const n = countOf(k); return `<button class="sty" style="--g:${g}" data-go-cat="${k}"><span class="sty-n">0${i + 1}</span><img src="${imgOf({image: 'svg:' + ci})}" alt="" loading="lazy"><h3>${CATS[k]}</h3><small>${n ? `${n} ${n === 1 ? 'modelo' : 'modelos'}` : 'Ver modelos'}<i><svg><use href="#i-arr"/></svg></i></small></button>`; }).join('');
+ $('styles').innerHTML = STY.map(([k, g, ci], i) => { const n = countOf(k), capa = capaCat(k); return `<button class="sty${capa ? ' sty-ft' : ''}" style="--g:${g}" data-go-cat="${k}"><span class="sty-n">${String(i + 1).padStart(2, '0')}</span><img src="${capa ? esc(imgOf(capa)) : imgOf({image: 'svg:' + ci})}" alt="" loading="lazy" decoding="async"><h3>${CATS[k]}</h3><small>${n ? `${n} ${n === 1 ? 'modelo' : 'modelos'}` : 'Ver modelos'}<i><svg><use href="#i-arr"/></svg></i></small></button>`; }).join('');
  $('mnavCats').innerHTML = FILTROS.filter(f => f[0] !== 'todos').map(([k, t]) => `<button class="cat" data-cat="${k}" data-go-cat="${k}">${t}<small>${countOf(k)}</small></button>`).join('');
  $('chips').innerHTML = FILTROS.map(([k, t]) => `<button class="chip${S.cat === k ? ' on' : ''}" role="tab" aria-selected="${S.cat === k}" data-cat="${k}">${t} <span style="opacity:.55;font-weight:500">${countOf(k)}</span></button>`).join('');
 };
