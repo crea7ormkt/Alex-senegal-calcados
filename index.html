@@ -1766,14 +1766,14 @@ const DB = {
  },
  async logout() { if (this.mode === 'demo') { store.set('alex_demo_admin', false); this._setAdmin(false); return; } await this._fb.au.signOut(this._fb.auth); },
  async save(p) {
-  const data = {name: p.name, category: p.category, color: p.color, description: p.description, price: p.price, oldPrice: p.oldPrice, wholesale: p.wholesale ?? null, tag: p.tag, isNew: p.isNew, sizes: p.sizes, low: p.low || [], stock: limpaStock(p.stock), images: p.images, image: p.images[0] || null, order: p.order ?? -Date.now()};
+  const data = {name: p.name, category: p.category, color: p.color, description: p.description, price: p.price, oldPrice: p.oldPrice, wholesale: p.wholesale ?? null, tag: p.tag, isNew: p.isNew, sizes: p.sizes, low: p.low || [], stock: limpaStock(p.stock), images: p.images, order: p.order ?? -Date.now()};
   if (this.mode === 'demo') {
    if (p.id) { const i = this.products.findIndex(x => x.id === p.id); this.products[i] = {...this.products[i], ...data, exemplo: false, updatedAt: Date.now()}; }
    else this.products.unshift({id: 'p' + Date.now(), ...data, createdAt: Date.now()});
    this._save(); this._onChange(this.products); return;
   }
   const {fs, db} = this._fb;
-  if (p.id) await fs.updateDoc(fs.doc(db, 'products', p.id), {...data, updatedAt: fs.serverTimestamp()});
+  if (p.id) await fs.updateDoc(fs.doc(db, 'products', p.id), {...data, image: null, updatedAt: fs.serverTimestamp()});
   else await fs.addDoc(fs.collection(db, 'products'), {...data, createdAt: Date.now(), updatedAt: fs.serverTimestamp()});
  },
  async remove(id) {
@@ -1838,7 +1838,9 @@ const DB = {
  onCfg(cb) { this._cfgCb = cb; },
  async saveCfg(c) {
   if (this.mode === 'demo') { store.set('alex_demo_site', c); this._cfgCb && this._cfgCb(c); return; }
-  const {fs, db} = this._fb; await fs.setDoc(fs.doc(db, 'config', 'site'), {...c, updatedAt: fs.serverTimestamp()});
+  // o Firestore não aceita lista dentro de lista: os passos do pop-up vão como {t, d} (limpaCfg lê os dois formatos)
+  const d = {...c, pop: {...c.pop, passos: c.pop.passos.map(([t, d]) => ({t, d}))}};
+  const {fs, db} = this._fb; await fs.setDoc(fs.doc(db, 'config', 'site'), {...d, updatedAt: fs.serverTimestamp()});
  },
  watchPedidos(cb) {
   this._pedCb = cb;
@@ -2018,6 +2020,11 @@ function aplicaCats(extra) {
  const sel = $('fCat'); if (sel) { const v = sel.value; sel.innerHTML = Object.entries(CATS).map(([k, t]) => `<option value="${k}">${esc(t)}</option>`).join('') + '<option value="__nova">+ Criar nova categoria…</option>'; sel.value = CATS[v] ? v : (v === '__nova' ? '__nova' : 'corrida'); }
  try { STY.splice(4, STY.length, ...extra.map((c, i) => [c.id, COR_CAT, [1, 4, 6, 8, 10][i % 5]])); paintCounts(); render(); } catch (e) {}
 }
+const erroSalvar = e => { const c = String(e && e.code || '');
+ if (/permission-denied|unauthenticated/.test(c)) return 'O Firebase não autorizou. Saia do painel, entre de novo e tente outra vez.';
+ if (/resource-exhausted/.test(c)) return 'O limite de uso do Firebase foi atingido. Tente mais tarde.';
+ if (/unavailable|deadline|network/.test(c) || !navigator.onLine) return 'Sem conexão com o banco de dados. Verifique a internet e tente de novo.';
+ return 'Não foi possível salvar. Tente de novo; se continuar, envie um print desta tela para o suporte.' + (c ? ` (código: ${c})` : ''); };
 async function novaCat(nome) {
  nome = txt(nome, '', 24); const id = slugCat(nome); if (!id) throw new Error('nome inválido');
  if (CATS[id]) return id;
@@ -2151,7 +2158,7 @@ $('cfgForm').addEventListener('submit', async e => {
   banners: CFG.banners.map((_, i) => ({on: f[`b${i}_on`].checked, img: BN_IMG[i] || '', tag: v(`b${i}_tag`), titulo: v(`b${i}_titulo`), texto: v(`b${i}_texto`), btn: v(`b${i}_btn`), destino: v(`b${i}_destino`), btnWa: v(`b${i}_btnWa`), msg: v(`b${i}_msg`)}))});
  $('cfgSave').disabled = true; $('cfgSave').textContent = 'Salvando…';
  try { await DB.saveCfg(novo); CFG_SUJO = false; aplicaCfg(novo); paintCfg(); toast('Site atualizado'); }
- catch (err) { console.error(err); $('cfgErr').textContent = 'Não foi possível salvar. Verifique a conexão e tente de novo.'; }
+ catch (err) { console.error(err); $('cfgErr').textContent = erroSalvar(err); }
  finally { $('cfgSave').disabled = false; $('cfgSave').textContent = 'Salvar alterações'; }
 });
 $('cfgReset').addEventListener('click', () => { const b = $('cfgReset'); if (b.dataset.ok !== '1') { b.dataset.ok = '1'; b.textContent = 'Tem certeza? Toque de novo'; setTimeout(() => { b.dataset.ok = ''; b.textContent = 'Restaurar textos originais'; }, 3000); return; } b.dataset.ok = ''; b.textContent = 'Restaurar textos originais'; CFG = limpaCfg({cats: CFG.cats}); paintCfg(); CFG_SUJO = true; toast('Textos originais carregados. Toque em Salvar para aplicar.'); });
@@ -2617,7 +2624,7 @@ $('fm').addEventListener('submit', async e => {
   if (cat === '__nova') cat = await novaCat($('fNewCat').value);
   await DB.save({id: FM.id, order: FM.order, name, category: cat, color: $('fColor').value.trim(), description: $('fDesc').value.trim(), price: Math.round(price * 100) / 100, oldPrice: old ? Math.round(old * 100) / 100 : null, wholesale: wh ? Math.round(wh * 100) / 100 : null, tag: $('fTag').value.trim().toUpperCase(), isNew: $('fNew').checked, sizes, low, stock, images: FM.images.slice(0, 3)});
   closeOv('fmOv'); toast(FM.id ? 'Tênis atualizado' : 'Tênis cadastrado e já visível no catálogo');
- } catch (err) { console.error(err); $('fmErr').textContent = 'Não foi possível salvar. Verifique a conexão e tente de novo.'; }
+ } catch (err) { console.error(err); $('fmErr').textContent = erroSalvar(err); }
  finally { $('fmSave').disabled = false; $('fmSave').textContent = 'Salvar tênis'; }
 });
 let DEL = null;
